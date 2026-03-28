@@ -2,7 +2,7 @@
 
 Find recipes fast, keep things easy.
 
-## 🚀 Getting Started
+## 🚀 Getting Starteda
 
 ```bash
 npm install
